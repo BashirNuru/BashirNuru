@@ -1,9 +1,8 @@
-## Hi there 👋
 Data analyst and IB Geography History and ESS teacher. I use Python, statistics and machine learning to answer questions about exam results, educational equity and energy access, especially in Kenya and East Africa etc
 
 🎓 10 years teaching IB Diploma, A level and IGCSE Geography and History in Kenya, Germany and the UK
 📊 Training in Data Science & AI at Moringa School (Python, SQL, R, SPSS)
-🌍 MA in Economic Geography (University of Nairobi) in progress, researching solar energy adoption
+🌍 MA in Economic Geography (University of Nairobi) in progress, researching solar energy adoption in rural areas
 📝 Examiner for OCR, AQA and CCEA; consultant with KICD and KNEC
 🌱 Fellow of the Royal Geographical Society 
 <!--
