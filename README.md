@@ -9,6 +9,7 @@ Data analyst and IB Geography History and ESS teacher. I use Python, statistics 
 ### 📂 Projects
 
 - [Public education spending in Africa](https://github.com/BashirNuru/africa-education-spending-analysis): how many of Africa's 54 countries meet the 4–6% of GDP education benchmark?
+- [Early childhood, private schooling and STEM in Africa](https://github.com/BashirNuru/africa-early-childhood-private-schooling-stem): how does Africa compare with the world, and does private provision fill the pre-primary gap?
 - [Who gets the grades? A-level attainment in England](https://github.com/BashirNuru/a-level-attainment-analysis)
 - [IB Diploma November 2025 results](https://github.com/BashirNuru/ib-dp-nov2025-results-analysis)
 - [KCSE 2025 analysis](https://github.com/BashirNuru/Learning)
