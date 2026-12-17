@@ -13,6 +13,7 @@ Data analyst and IB Geography History and ESS teacher. I use Python, statistics 
 - [Who gets the grades? A-level attainment in England](https://github.com/BashirNuru/a-level-attainment-analysis)
 - [IB Diploma November 2025 results](https://github.com/BashirNuru/ib-dp-nov2025-results-analysis)
 - [KCSE 2025 analysis](https://github.com/BashirNuru/Learning)
+- [Offgrid renewable in the Global South, 2000–2024](https://github.com/BashirNuru/Projects-/tree/main/offgrid-renewable-in-the-global-south): who do off-grid renewables serve, and is access getting better?
 - [Access to electricity, 1990–2024](https://github.com/BashirNuru/Electricity-access)
 
 ➡️ **[See all my projects](https://github.com/BashirNuru/Projects-)**
