@@ -18,7 +18,7 @@ My projects are grouped into three folders in my **[Projects repository](https:/
 #### 🎓 [Education Data Analysis](https://github.com/BashirNuru/Projects-/tree/main/EDUCATION%20DATA%20ANALYSIS)
 - [KJSEA RESULTS 2026 - WHO IS BEING LEFT BEHIND](https://github.com/BashirNuru/Projects-/tree/main/EDUCATION%20DATA%20ANALYSIS/kjsea-results-2026-who-is-being-left-behind): which Grade 9 learners and counties are falling behind, and where should help go first?
 - [Unequal Foundation – County Disparities in Kenya's Basic Education Resources](https://github.com/BashirNuru/Projects-/tree/main/EDUCATION%20DATA%20ANALYSIS/unequal-foundation-kenya-basic-education): how unevenly are teachers, power, internet and public, private and international schools spread across Kenya's 47 counties?
-- [KCSE 2025 analysis](https://github.com/BashirNuru/Learning)
+- [KCSE 2025 analysis](https://github.com/BashirNuru/kcse-2025-analysis)
 - [Who gets the grades? A-level attainment in England](https://github.com/BashirNuru/a-level-attainment-analysis)
 - [IB Diploma November 2025 results](https://github.com/BashirNuru/ib-dp-nov2025-results-analysis)
 - [Public education spending in Africa](https://github.com/BashirNuru/africa-education-spending-analysis): how many of Africa's 54 countries meet the 4–6% of GDP education benchmark?
