@@ -24,6 +24,10 @@ My projects are grouped into three folders in my **[Projects repository](https:/
 - [Public education spending in Africa](https://github.com/BashirNuru/africa-education-spending-analysis): how many of Africa's 54 countries meet the 4–6% of GDP education benchmark?
 - [Early childhood, private schooling and STEM in Africa](https://github.com/BashirNuru/africa-early-childhood-private-schooling-stem): how does Africa compare with the world, and does private provision fill the pre-primary gap?
 - [What drives student GPA? Academic, lifestyle and GIS analysis](https://github.com/BashirNuru/Projects-/tree/main/EDUCATION%20DATA%20ANALYSIS/student-gpa-analysis)
+- [World Status of Education](https://github.com/BashirNuru/world-education-analytics): where does the world stand on completion, learning, equity and finance, and what predicts completion? (217 economies)
+- [IB vs Cambridge IGCSE/A Level in Africa](https://github.com/BashirNuru/africa-ib-cambridge-curricula): how far do international curricula reach into African school systems?
+- [Cambridge IGCSE June 2026 results](https://github.com/BashirNuru/igcse-june-2026-results)
+- [State of Basic Education in Kenya: audit FY2024/25](https://github.com/BashirNuru/kenya-basic-education-audit-2025): what the Auditor-General's report shows about how Kenya funds basic education
 
 #### ⚡ [Energy Access](https://github.com/BashirNuru/Projects-/tree/main/ENERGY%20ACCESS)
 - [Offgrid renewable in the Global South, 2000–2024](https://github.com/BashirNuru/Projects-/tree/main/ENERGY%20ACCESS/offgrid-renewable-in-the-global-south): who do off-grid renewables serve, and is access getting better?
