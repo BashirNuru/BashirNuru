@@ -8,14 +8,25 @@ Data analyst and IB Geography History and ESS teacher. I use Python, statistics 
 
 ### 📂 Projects
 
-- [Unequal Foundation – County Disparities in Kenya's Basic Education Resources](https://github.com/BashirNuru/Projects-/tree/main/unequal-foundation-kenya-basic-education): how unevenly are teachers, power, internet and public, private and international schools spread across Kenya's 47 counties?
-- [KJSEA RESULTS 2026 - WHO IS BEING LEFT BEHIND](https://github.com/BashirNuru/Projects-/tree/main/kjsea-results-2026-who-is-being-left-behind): which Grade 9 learners and counties are falling behind, and where should help go first?
-- [Public education spending in Africa](https://github.com/BashirNuru/africa-education-spending-analysis): how many of Africa's 54 countries meet the 4–6% of GDP education benchmark?
-- [Early childhood, private schooling and STEM in Africa](https://github.com/BashirNuru/africa-early-childhood-private-schooling-stem): how does Africa compare with the world, and does private provision fill the pre-primary gap?
+My projects are grouped into three folders in my **[Projects repository](https://github.com/BashirNuru/Projects-)**.
+
+#### 🤖 [AI and Education](https://github.com/BashirNuru/Projects-/tree/main/AI%20AND%20EDUCATION)
+- [From strategy to practice: AI policy implementation in Kenya](https://github.com/BashirNuru/Projects-/tree/main/AI%20AND%20EDUCATION/kenya-ai-governance-survey-evidence): how wide is the gap between AI adoption and AI governance, and what does it mean for schools?
+- [Digital readiness and AI adoption in Kenyan schools](https://github.com/BashirNuru/Projects-/tree/main/AI%20AND%20EDUCATION/kenya-school-digital-readiness): how ready are Kenya's public schools for digital learning, and how could AI reach them by 2030?
+- [Generative AI use and student outcomes](https://github.com/BashirNuru/Projects-/tree/main/AI%20AND%20EDUCATION/ai-student-impact-analysis): how do the amount and purpose of AI use relate to GPA, skill retention, anxiety and burnout?
+
+#### 🎓 [Education Data Analysis](https://github.com/BashirNuru/Projects-/tree/main/EDUCATION%20DATA%20ANALYSIS)
+- [KJSEA RESULTS 2026 - WHO IS BEING LEFT BEHIND](https://github.com/BashirNuru/Projects-/tree/main/EDUCATION%20DATA%20ANALYSIS/kjsea-results-2026-who-is-being-left-behind): which Grade 9 learners and counties are falling behind, and where should help go first?
+- [Unequal Foundation – County Disparities in Kenya's Basic Education Resources](https://github.com/BashirNuru/Projects-/tree/main/EDUCATION%20DATA%20ANALYSIS/unequal-foundation-kenya-basic-education): how unevenly are teachers, power, internet and public, private and international schools spread across Kenya's 47 counties?
+- [KCSE 2025 analysis](https://github.com/BashirNuru/Learning)
 - [Who gets the grades? A-level attainment in England](https://github.com/BashirNuru/a-level-attainment-analysis)
 - [IB Diploma November 2025 results](https://github.com/BashirNuru/ib-dp-nov2025-results-analysis)
-- [KCSE 2025 analysis](https://github.com/BashirNuru/Learning)
-- [Offgrid renewable in the Global South, 2000–2024](https://github.com/BashirNuru/Projects-/tree/main/offgrid-renewable-in-the-global-south): who do off-grid renewables serve, and is access getting better?
+- [Public education spending in Africa](https://github.com/BashirNuru/africa-education-spending-analysis): how many of Africa's 54 countries meet the 4–6% of GDP education benchmark?
+- [Early childhood, private schooling and STEM in Africa](https://github.com/BashirNuru/africa-early-childhood-private-schooling-stem): how does Africa compare with the world, and does private provision fill the pre-primary gap?
+- [What drives student GPA? Academic, lifestyle and GIS analysis](https://github.com/BashirNuru/Projects-/tree/main/EDUCATION%20DATA%20ANALYSIS/student-gpa-analysis)
+
+#### ⚡ [Energy Access](https://github.com/BashirNuru/Projects-/tree/main/ENERGY%20ACCESS)
+- [Offgrid renewable in the Global South, 2000–2024](https://github.com/BashirNuru/Projects-/tree/main/ENERGY%20ACCESS/offgrid-renewable-in-the-global-south): who do off-grid renewables serve, and is access getting better?
 - [Access to electricity, 1990–2024](https://github.com/BashirNuru/Electricity-access)
 
 ➡️ **[See all my projects](https://github.com/BashirNuru/Projects-)**
