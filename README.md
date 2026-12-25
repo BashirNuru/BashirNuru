@@ -6,6 +6,10 @@ Data analyst and IB Geography History and ESS teacher. I use Python, statistics 
 📝 Examiner for OCR, AQA and CCEA; consultant with KICD and KNEC
 🌱 Fellow of the Royal Geographical Society 
 
+### 📊 Dashboards
+
+See my dashboards on **[Tableau Public](https://public.tableau.com/app/profile/bashir.nuru3535/vizzes)**, including [AI use in education, 2015–2026: can you trust this data?](https://public.tableau.com/app/profile/bashir.nuru3535/viz/AIuseineducation20152026canyoutrustthisdata/AIuseineducation)
+
 ### 📂 Projects
 
 My projects are grouped into three folders in my **[Projects repository](https://github.com/BashirNuru/Projects-)**.
