@@ -12,7 +12,7 @@ See my dashboards on **[Tableau Public](https://public.tableau.com/app/profile/b
 
 ### 📂 Projects
 
-My projects are grouped into three folders in my **[Projects repository](https://github.com/BashirNuru/Projects-)**.
+My projects are grouped into four folders in my **[Projects repository](https://github.com/BashirNuru/Projects-)**.
 
 #### 🤖 [AI and Education](https://github.com/BashirNuru/Projects-/tree/main/AI%20AND%20EDUCATION)
 - [From strategy to practice: AI policy implementation in Kenya](https://github.com/BashirNuru/Projects-/tree/main/AI%20AND%20EDUCATION/kenya-ai-governance-survey-evidence): how wide is the gap between AI adoption and AI governance, and what does it mean for schools?
@@ -32,6 +32,9 @@ My projects are grouped into three folders in my **[Projects repository](https:/
 - [IB vs Cambridge IGCSE/A Level in Africa](https://github.com/BashirNuru/africa-ib-cambridge-curricula): how far do international curricula reach into African school systems?
 - [Cambridge IGCSE June 2026 results](https://github.com/BashirNuru/igcse-june-2026-results)
 - [State of Basic Education in Kenya: audit FY2024/25](https://github.com/BashirNuru/kenya-basic-education-audit-2025): what the Auditor-General's report shows about how Kenya funds basic education
+
+#### 🏛️ [Higher Education](https://github.com/BashirNuru/Projects-/tree/main/HIGHER%20EDUCATION)
+- [Scenario Analysis of Graduation from Kenyan Universities](https://github.com/BashirNuru/Projects-/tree/main/HIGHER%20EDUCATION/scenario-analysis-kenyan-university-graduation): who finishes on time by gender, region and course, how does it link to jobs, and what would change it?
 
 #### ⚡ [Energy Access](https://github.com/BashirNuru/Projects-/tree/main/ENERGY%20ACCESS)
 - [Offgrid renewable in the Global South, 2000–2024](https://github.com/BashirNuru/Projects-/tree/main/ENERGY%20ACCESS/offgrid-renewable-in-the-global-south): who do off-grid renewables serve, and is access getting better?
